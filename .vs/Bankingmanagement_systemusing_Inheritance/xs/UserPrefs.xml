@@ -1,0 +1,25 @@
+﻿<Properties StartupConfiguration="{F2E6413D-307A-4251-9D50-D870320DFA2A}|Default">
+  <MonoDevelop.Ide.Workbench ActiveDocument="Bankingmanagement_systemusing_Inheritance/Program.cs">
+    <Files>
+      <File FileName="Bankingmanagement_systemusing_Inheritance/Program.cs" Line="23" Column="10" />
+    </Files>
+    <Pads>
+      <Pad Id="ProjectPad">
+        <State name="__root__">
+          <Node name="Bankingmanagement_systemusing_Inheritance" expanded="True">
+            <Node name="Bankingmanagement_systemusing_Inheritance" expanded="True">
+              <Node name="Program.cs" selected="True" />
+            </Node>
+          </Node>
+        </State>
+      </Pad>
+    </Pads>
+  </MonoDevelop.Ide.Workbench>
+  <MonoDevelop.Ide.Workspace ActiveConfiguration="Debug" />
+  <MultiItemStartupConfigurations />
+  <MonoDevelop.Ide.DebuggingService.PinnedWatches />
+  <MonoDevelop.Ide.ItemProperties.Bankingmanagement__systemusing__Inheritance PreferredExecutionTarget="MonoDevelop.Default" FirstBuild="True" />
+  <MonoDevelop.Ide.DebuggingService.Breakpoints>
+    <BreakpointStore />
+  </MonoDevelop.Ide.DebuggingService.Breakpoints>
+</Properties>
